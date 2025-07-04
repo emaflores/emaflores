@@ -1,31 +1,30 @@
-### 🌟 About Me  
-I am a backend developer with over 4 years of experience designing and implementing scalable microservices using **Java** and **Spring Framework**. I am passionate about solving complex problems, learning new technologies, and collaborating with teams to achieve outstanding results.
+### 🌟 Sobre mi 
+Soy desarrollador backend con más de 5 años de experiencia diseñando e implementando microservicios escalables con **Java** y **Spring Framework**. Me apasiona resolver problemas complejos, aprender nuevas tecnologías y colaborar con equipos para lograr resultados excepcionales.
 
 ---
 
 ### 💻 Technical Skills  
-- **Languages and Frameworks**: Java, Spring Boot, Hibernate.  
-- **Databases**: MySQL, PostgreSQL, SQL Server.  
-- **Tools and Methodologies**: Git/GitHub, CI/CD, Agile methodologies (Scrum).  
-- **Infrastructure**: OpenShift, ElasticSearch, Kibana, ETL.  
-- **Testing**: JUnit, Mockito, Selenium.  
+- **Languages and Frameworks**: Java, Spring Boot, Hibernate, Spring Data JPA, Spring Security, Node.js, Express, TypeScript
+- **Databases**: MySQL, PostgreSQL, SQL Server, MongoDB, Redis (clave-valor)
+- **Messaging & Event-Driven Architecture**: Apache Kafka, RabbitMQ, AWS SNS, AWS SQS
+- **Tools & Methodologies**: Git/GitHub, CI/CD, Jenkins, Agile methodologies (Scrum, Kanban)
+- **Infrastructure & Monitoring**: Docker, Kubernetes, OpenShift, ElasticSearch, Kibana
+- **Testing**: JUnit, Mockito, MockMvc, MockServer, Selenium
 
 ---
 
-### 🚀 Featured Projects  
-- **File Management:** Developed a web application for uploading, storing, and managing files using Spring Boot and relational databases.  
-- **Burger Orders:** Interactive front-end application allowing users to customize and place orders.  
+### 🚀 Proyectos destacados
+- **Gestión de archivos:** Se desarrolló una aplicación web para subir, almacenar y gestionar archivos mediante Spring Boot y bases de datos relacionales.
+- **Pedidos de hamburguesas:** Aplicación frontend interactiva que permite a los usuarios personalizar y realizar pedidos.
 
 ---
 
-### 🎯 Interests  
-- Backend development for web and mobile applications.  
-- Machine Learning and Artificial Intelligence.  
-- Internet of Things (IoT).  
+### 🎯 Intereses  
+- Backend development
+- Mobile development
 
 ---
 
-### 📬 Contact Me  
+### 📬 Contacto  
 - **Email**: emanuelzero@gmail.com  
 - **LinkedIn**: [linkedin.com/in/emanuelzero](#)  
-- **Projects**: Explore my repositories here on GitHub.
