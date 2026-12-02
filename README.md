@@ -1,30 +1,67 @@
-### 🌟 Sobre mi 
-Soy desarrollador backend con más de 5 años de experiencia diseñando e implementando microservicios escalables con **Java** y **Spring Framework**. Me apasiona resolver problemas complejos, aprender nuevas tecnologías y colaborar con equipos para lograr resultados excepcionales.
+# Hi, I'm Emanuel 👋
 
----
+## About me
 
-### 💻 Technical Skills  
-- **Languages and Frameworks**: Java, Spring Boot, Hibernate, Spring Data JPA, Spring Security, Node.js, Express, TypeScript
-- **Databases**: MySQL, PostgreSQL, SQL Server, MongoDB, Redis (clave-valor)
-- **Messaging & Event-Driven Architecture**: Apache Kafka, RabbitMQ, AWS SNS, AWS SQS
-- **Tools & Methodologies**: Git/GitHub, CI/CD, Jenkins, Agile methodologies (Scrum, Kanban)
-- **Infrastructure & Monitoring**: Docker, Kubernetes, OpenShift, ElasticSearch, Kibana
-- **Testing**: JUnit, Mockito, MockMvc, MockServer, Selenium
+Backend Software Engineer with 5+ years of professional experience designing, developing, and maintaining backend applications, microservices, and distributed systems across banking, fintech, e-commerce, and telecommunications.
 
----
+Computer Science graduate from the National University of Córdoba (UNC), Argentina.
 
-### 🚀 Proyectos destacados
-- **Gestión de archivos:** Se desarrolló una aplicación web para subir, almacenar y gestionar archivos mediante Spring Boot y bases de datos relacionales.
-- **Pedidos de hamburguesas:** Aplicación frontend interactiva que permite a los usuarios personalizar y realizar pedidos.
+Passionate about software architecture, clean code, problem-solving, and continuous learning.
 
----
+## Technical Skills
 
-### 🎯 Intereses  
-- Backend development
-- Mobile development
+**Languages & Frameworks**
+- Java 8/11/17/21
+- Spring Boot, Spring Data JPA, Hibernate
+- Node.js, TypeScript
 
----
+**Architecture & Design**
+- Microservices
+- REST APIs
+- Event-Driven Architecture
+- Distributed Systems
+- SOLID Principles & Design Patterns
 
-### 📬 Contacto  
-- **Email**: emanuelzero@gmail.com  
-- **LinkedIn**: [linkedin.com/in/emanuelzero](#)  
+**Databases**
+- PostgreSQL, MySQL, SQL Server, Oracle
+- MongoDB, Redis, DynamoDB
+
+**Cloud & Infrastructure**
+- AWS (SNS, SQS, S3)
+- Apache Kafka
+- Docker, Kubernetes, OpenShift
+- CI/CD, GitHub Actions
+
+**Testing & Observability**
+- JUnit, Mockito, WireMock
+- Elasticsearch, Kibana, Grafana
+- Swagger / OpenAPI
+
+**AI-Assisted Development**
+- Claude Code
+- GitHub Copilot
+- Cursor
+
+## Professional Experience
+
+I've contributed to software solutions for companies such as:
+
+- Santander
+- Claro
+- Banco Itaú / Macro BMA
+- ICBC
+- Mercado Libre
+
+## Areas of Interest
+
+- Backend Engineering
+- Software Architecture & System Design
+- Cloud Computing
+- Artificial Intelligence
+- Mobile Application Development
+
+## Contact
+
+- LinkedIn: [linkedin.com/in/emaflores](https://www.linkedin.com/in/emaflores/)
+- Email: emanuelzero@gmail.com
+- Location: Córdoba, Argentina
